@@ -1,0 +1,1 @@
+IntelliStock — Vercel-ready MVP by YashCo& Global. See SETUP.md for Supabase authentication, secure admin setup, and deployment instructions.
