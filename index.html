@@ -17,7 +17,7 @@
 <script>
 const ADMIN="yashrajsingh280@gmail.com";
 // Add Supabase project URL and anon key here after creating the project. Never put service_role key in browser code.
-const SUPABASE_URL="https://hhaavajgzfjazoqrawth.supabase.co/rest/v1/";
+const SUPABASE_URL="https://hhaavajgzfjazoqrawth.supabase.co";
 const SUPABASE_ANON_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhoYWF2YWpnemZqYXpvcXJhd3RoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYyMTc2NzksImV4cCI6MjExMTc5MzY3OX0.jyIvuPd5RlzS7f7owhAg4wvWOH87hmFUxyJIe1SJGZo";
 const db=SUPABASE_URL&&SUPABASE_ANON_KEY?supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY):null;
 let current=null,profile=null,products=[],tx=[],demo=false;
