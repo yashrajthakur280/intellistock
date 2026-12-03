@@ -17,8 +17,8 @@
 <script>
 const ADMIN="yashrajsingh280@gmail.com";
 // Add Supabase project URL and anon key here after creating the project. Never put service_role key in browser code.
-const SUPABASE_URL="hhaavajgzfjazoqrawth";
-const SUPABASE_ANON_KEY="ap-southeast-1";
+const SUPABASE_URL="https://hhaavajgzfjazoqrawth.supabase.co/rest/v1/";
+const SUPABASE_ANON_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhoYWF2YWpnemZqYXpvcXJhd3RoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYyMTc2NzksImV4cCI6MjExMTc5MzY3OX0.jyIvuPd5RlzS7f7owhAg4wvWOH87hmFUxyJIe1SJGZo";
 const db=SUPABASE_URL&&SUPABASE_ANON_KEY?supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY):null;
 let current=null,profile=null,products=[],tx=[],demo=false;
 const sample=[{id:"p1",name:"Basmati Rice 5kg",sku:"GRC-001",category:"Grains",qty:18,min:25,max:100,cost:420,price:520,supplier:"Punjab Foods",lead:3},{id:"p2",name:"Wheat Flour 10kg",sku:"GRC-002",category:"Grains",qty:65,min:20,max:90,cost:310,price:390,supplier:"Punjab Foods",lead:4},{id:"p3",name:"Sunflower Oil 1L",sku:"OIL-001",category:"Essentials",qty:9,min:20,max:70,cost:112,price:145,supplier:"Fresh Supplies",lead:2},{id:"p4",name:"Full Cream Milk 1L",sku:"DAI-001",category:"Dairy",qty:42,min:30,max:80,cost:55,price:68,supplier:"Daily Dairy",lead:1},{id:"p5",name:"Tea 500g",sku:"BEV-001",category:"Beverages",qty:120,min:15,max:65,cost:185,price:240,supplier:"Fresh Supplies",lead:5},{id:"p6",name:"Sugar 1kg",sku:"GRC-003",category:"Essentials",qty:0,min:25,max:100,cost:42,price:55,supplier:"Punjab Foods",lead:3}];
